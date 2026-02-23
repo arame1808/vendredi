@@ -1,0 +1,11 @@
+name:testing github workflows
+
+on : push
+
+jobs:
+  init :
+    runs-on: ubuntu-latest
+    steps:
+        run: echo 'hello arame' 
+        run: $HOSTNAME
+        
